@@ -75,4 +75,7 @@ The following features are engineered from the raw data:
 After running the pipeline, you will find visualizations showing the actual vs. predicted stock prices, as well as historical price and volume trends. The console output will display the RMSE and MAE scores.
 
 ---
-*Created for Internship Project Submission*
+## Author
+- Name: Kaviha R M
+- MailId: kaviharavichandran2006@gmail.com
+
